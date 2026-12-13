@@ -198,7 +198,8 @@ function check_depend_version() {
 check_depend_version
 
 module purge
-module load java/21 nextflow/25
+module load java/21 nextflow/26.10.6
+export NXF_SYNTAX_PARSER=v1
 
 # Function to convert colon-delimited sequences to multi-FASTA format
 function convert_colon_delimited_to_fasta() {
